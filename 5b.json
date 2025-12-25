@@ -1,0 +1,9 @@
+{
+  "name": "NFTFAN 2026 5B Bond",
+  "description": "This NFT represents a staked bond in the NFTFAN Bonds 2026 collection.",
+  "image": "https://pbs.twimg.com/media/G9A92wzXIAARdV8?format=jpg&name=large",
+  "attributes": [
+    { "trait_type": "Duration", "value": "100S" },
+    { "trait_type": "Tokens Staked", "value": "5B NFTFAN" }
+  ]
+}
